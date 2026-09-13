@@ -22,10 +22,10 @@ export default function Home() {
           <div className="mb-12 grid gap-7 lg:grid-cols-[.72fr_1.28fr] lg:items-end">
             <div>
               <p className="text-[11px] font-black uppercase tracking-[.18em] text-[#79a7ff]">{es ? "Trabajo seleccionado" : "Selected work"}</p>
-              <p className="mt-3 max-w-sm text-sm font-medium leading-6 text-white/34">{es ? "Son proyectos que hice a partir de necesidades reales. Para poder mostrarlos sin exponer información privada, las demos usan datos ficticios." : "Systems built around real operational needs. Public versions use synthetic data."}</p>
+              <p className="mt-3 max-w-sm text-sm font-medium leading-6 text-white/34">{es ? "Proyectos que hice a partir de necesidades reales: sitios publicados y demos de sistemas. Las demos usan datos ficticios para proteger la información privada." : "Projects built around real needs: live websites and system demos. Demos use synthetic data to protect private information."}</p>
             </div>
             <h2 className="max-w-5xl text-4xl font-black leading-[1.02] tracking-[-.055em] text-white md:text-6xl">
-              {es ? "No son ideas ni mockups: son sistemas que hice y que podés probar." : "Not mockups: demonstrable versions of real systems."}
+              {es ? "Sitios y sistemas que hice y que podés explorar." : "Websites and systems I built that you can explore."}
             </h2>
           </div>
           <div className="grid gap-4">{projects.map((project, index) => <ProjectCard key={project.slug} project={project} index={index} />)}</div>

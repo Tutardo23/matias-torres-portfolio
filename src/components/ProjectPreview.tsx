@@ -3,6 +3,16 @@ import type { Project } from "@/lib/projects";
 export default function ProjectPreview({ project }: { project: Project }) {
   const common = "relative overflow-hidden rounded-2xl border border-white/10 bg-[#0a0f17] shadow-2xl";
 
+  if (project.slug === "hay-pique") {
+    return (
+      <div className={`${common} flex h-48 flex-col justify-between bg-[#f7f4e9] p-6 text-[#27383b]`} aria-hidden="true">
+        <div className="flex items-center justify-between"><span className="text-xs font-bold uppercase tracking-widest">Fundación</span><span className="h-3 w-3 rounded-full bg-[#23adba]" /></div>
+        <p className="text-4xl font-black tracking-tight">¡Hay Pique!</p>
+        <div className="flex items-center justify-between border-t border-[#27383b]/15 pt-3"><span className="text-xs font-bold">haypique.org</span><span className="text-sm text-[#16848f]">↗</span></div>
+      </div>
+    );
+  }
+
   if (project.slug === "network-insights") {
     return (
       <div className={`${common} h-48 bg-[#edf4ff] p-4 text-[#123868]`} aria-hidden="true">

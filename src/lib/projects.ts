@@ -1,6 +1,7 @@
 export type Localized = { es: string; en: string };
 export type Project = {
   slug: string;
+  liveUrl?: string;
   eyebrow: Localized;
   title: Localized;
   description: Localized;
@@ -16,6 +17,53 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+{
+  "slug": "hay-pique",
+  "liveUrl": "https://www.haypique.org/",
+  "eyebrow": {
+    "es": "Web institucional / Sitio publicado",
+    "en": "Institutional website / Live site"
+  },
+  "title": {
+    "es": "Fundación Hay Pique",
+    "en": "Fundación Hay Pique"
+  },
+  "description": {
+    "es": "Diseñé y desarrollé el sitio de Fundación Hay Pique, en Tucumán: su historia, programas y formas de sumarse, con accesos a contacto, voluntariado y colaboración.",
+    "en": "I designed and built Fundación Hay Pique’s website in Tucumán, presenting its story, programs and ways to get involved, with links for contact, volunteering and contributions."
+  },
+  "proof": {
+    "es": "Sitio público de la fundación, con diseño y desarrollo firmado por TORR.",
+    "en": "The foundation’s public website, with design and development credited to TORR."
+  },
+  "problem": {
+    "es": "Presentar el trabajo de la fundación y facilitar que las personas encuentren cómo participar.",
+    "en": "Present the foundation’s work and help people find ways to participate."
+  },
+  "contribution": {
+    "es": "Diseño y desarrollo del sitio institucional, organización de contenidos y accesos de contacto.",
+    "en": "Website design and development, content organization and contact links."
+  },
+  "decisions": {
+    "es": "Organicé la navegación alrededor de la historia, los programas y las formas de sumarse.",
+    "en": "I organized navigation around the story, programs and ways to get involved."
+  },
+  "result": {
+    "es": "Una web publicada que reúne la información de la fundación y sus canales de participación.",
+    "en": "A live website bringing together the foundation’s information and participation channels."
+  },
+  "synthetic": {
+    "es": "Este enlace abre el sitio público de la fundación.",
+    "en": "This link opens the foundation’s public website."
+  },
+  "stack": [
+    "Diseño web / Web design",
+    "WhatsApp",
+    "Sitio institucional / Institutional site"
+  ],
+  "year": "2026",
+  "source": "Fundación Hay Pique"
+},
   {
     slug: "network-insights",
     eyebrow: { es: "Datos / Analytics", en: "Data / Analytics" },
